@@ -1,0 +1,72 @@
+[
+  {
+    "hostname": "localhost",
+    "name": "Voyager Fixture MCP",
+    "endpoint": "http://127.0.0.1:3921/mcp",
+    "description": "Local demo MCP server shipped with Voyager",
+    "authRequired": true
+  },
+  {
+    "hostname": "127.0.0.1",
+    "name": "Voyager Fixture MCP",
+    "endpoint": "http://127.0.0.1:3921/mcp",
+    "description": "Local demo MCP server shipped with Voyager",
+    "authRequired": true
+  },
+  {
+    "hostname": "github.com",
+    "name": "GitHub MCP",
+    "endpoint": "https://api.githubcopilot.com/mcp/",
+    "description": "Official GitHub MCP server (requires GitHub token)",
+    "authRequired": true
+  },
+  {
+    "hostname": "www.github.com",
+    "name": "GitHub MCP",
+    "endpoint": "https://api.githubcopilot.com/mcp/",
+    "description": "Official GitHub MCP server (requires GitHub token)",
+    "authRequired": true
+  },
+  {
+    "hostname": "linear.app",
+    "name": "Linear MCP",
+    "endpoint": "https://mcp.linear.app/sse",
+    "description": "Linear project management MCP",
+    "authRequired": true
+  },
+  {
+    "hostname": "notion.so",
+    "name": "Notion MCP",
+    "endpoint": "https://mcp.notion.com/mcp",
+    "description": "Notion workspace MCP",
+    "authRequired": true
+  },
+  {
+    "hostname": "www.notion.so",
+    "name": "Notion MCP",
+    "endpoint": "https://mcp.notion.com/mcp",
+    "description": "Notion workspace MCP",
+    "authRequired": true
+  },
+  {
+    "hostname": "slack.com",
+    "name": "Slack MCP",
+    "endpoint": "https://mcp.slack.com/mcp",
+    "description": "Slack workspace MCP",
+    "authRequired": true
+  },
+  {
+    "hostname": "app.slack.com",
+    "name": "Slack MCP",
+    "endpoint": "https://mcp.slack.com/mcp",
+    "description": "Slack workspace MCP",
+    "authRequired": true
+  },
+  {
+    "hostname": "sentry.io",
+    "name": "Sentry MCP",
+    "endpoint": "https://mcp.sentry.dev/mcp",
+    "description": "Sentry issue tracking MCP",
+    "authRequired": true
+  }
+]
